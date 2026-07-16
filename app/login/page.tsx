@@ -22,10 +22,6 @@ export default async function LoginPage() {
         </div>
 
         <LoginForm />
-
-        <p className="mt-6 text-center text-xs text-muted">
-          아이디와 비밀번호는 강사님이 나눠드려요. 못 받았다면 손을 들어 주세요 🙋
-        </p>
       </div>
     </main>
   );
